@@ -564,3 +564,18 @@ body {
   font-family: monospace;
   font-size: 0.82rem;
 }
+
+.workspace-grid > *, .radar-grid > *, .workspace-grid .card, .tabs > * {
+  min-width: 0;
+}
+.workspace-grid .code-box { max-width: 100%; }
+.radar-bars { grid-template-columns: minmax(0, 1fr); }
+.radar-row, .radar-row-top > * { min-width: 0; }
+.radar-row-top { gap: .6rem; flex-wrap: wrap; }
+.radar-grid svg { max-width: 100%; }
+.workspace-grid .card-title, .locale-pills { flex-wrap: wrap; }
+.workspace-grid .card, .faq-preview-list { overflow-wrap: anywhere; }
+@media (max-width: 580px) {
+  .radar-grid { grid-template-columns: minmax(0, 1fr); }
+  .tabs .tab-btn, .locale-pills .locale-btn { min-height: 40px; }
+}
